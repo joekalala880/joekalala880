@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi, I'm Joel Kalala
 
-<!--
-**joekalala880/joekalala880** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student at the University of Southern Maine, focused on full-stack web development with React, Node.js, Express, MongoDB, and Java.
 
-Here are some ideas to get you started:
+What I build:
+Congo Unity Platform: full-stack MERN web app with JWT authentication and role-based access.
+Animal Shelter Management System: capstone MERN app for volunteer coordination and adoption workflows, built with a 5-person Agile team.
+Unix Command Shell: command interpreter in C++ supporting pipes, I/O redirection, and background execution.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tech I work with: JavaScript, Java, Python, C/C++, React, Node.js, Express, MongoDB, SQL, Git
+
+Let's connect:
+LinkedIn: https://www.linkedin.com/in/joel-kalala1-079492293/
+Email: kalalajoel27@gmail.com
+
+Open to Software Engineering internship / new-grad opportunities.
