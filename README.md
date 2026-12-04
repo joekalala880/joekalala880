@@ -1,23 +1,15 @@
-Hi, I'm Joel Kalala. I'm a Computer Science student at the University of Southern Maine, and I'm looking for my first software engineering job or internship.
+Hi, I'm Joel Kalala. I study computer science at the University of Southern Maine and I'm looking for my first software engineering job or internship.
 
-I'm from the DR Congo, and a lot of my projects come from that: a support platform for the Congolese community, and games set on the Congo River and in Kinshasa.
+I'm from the DR Congo, and a lot of what I build comes from that.
 
-Projects I'd start with:
+- [congolese-community-platform](https://github.com/joekalala880/congolese-community-platform): React, Express and MongoDB app where people ask for help with housing, food, healthcare and immigration. Live on Vercel and Render.
+- [Lyrics Phrase Search](https://github.com/joekalala880/Implemented-lyrics-phrase-search-and-ranking-engine): Java, finds and ranks songs by a lyrics phrase (data structures class, with classmates).
+- [myshell](https://github.com/joekalala880/Basic-Shell-Command-Interpreter): a basic shell in C with fork/exec and output redirection.
+- [River Run: Congo](https://github.com/joekalala880/river-run-congo): my Unity final for COS 212.
+- [Congo Unity Platform](https://github.com/joekalala880/congo-unity-platform): React and Firebase, with 694 tests on the Firestore rules. Built with a lot of help from Claude Code.
 
-- [congolese-community-platform](https://github.com/joekalala880/congolese-community-platform): a full-stack app (React, Node.js, Express, MongoDB) where people can ask for help with housing, food, healthcare and immigration. I built it myself and it's live. The README also explains a security mistake I made and how I fixed it.
-- [Lyrics Phrase Search Engine](https://github.com/joekalala880/Implemented-lyrics-phrase-search-and-ranking-engine): a Java data structures project that finds and ranks songs by a lyrics phrase in a file of 10,000+ songs. Done with classmates.
-- [MyShell](https://github.com/joekalala880/Basic-Shell-Command-Interpreter): a small shell in C using fork, execvp and dup2 for output redirection.
-- [River Run: Congo](https://github.com/joekalala880/river-run-congo): my final Unity game for COS 212, with a gameplay video.
-- [Congo Unity Platform](https://github.com/joekalala880/congo-unity-platform): a bigger React and Firebase app with 694 tests on the database security rules. I built it with a lot of help from Claude Code, and the README says what that means.
+Not on GitHub: an Animal Shelter Management System (MERN capstone with a 5-person team), and Pintos threads and user programs in C for my operating systems class (COS 450).
 
-Work that isn't on my GitHub:
+Java, JavaScript, C/C++, C#, Python, SQL, React, Node.js, Express, MongoDB, Firebase, Unity, Git
 
-- Animal Shelter Management System: a MERN capstone app for volunteer coordination and adoptions, built with a 5-person team.
-- Pintos in my operating systems class (COS 450), in C: threads and user programs. That code isn't public because it's a class assignment.
-
-Languages and tools: Java, JavaScript, C/C++, C#, Python, SQL, React, Node.js, Express, MongoDB, Firebase, Unity, Git.
-
-Each README says what I did myself, what was starter code from a class, and what I did with classmates or with an AI assistant.
-
-LinkedIn: https://www.linkedin.com/in/joel-kalala1-079492293/
-Email: kalalajoel27@gmail.com
+[LinkedIn](https://www.linkedin.com/in/joel-kalala1-079492293/) · kalalajoel27@gmail.com
